@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Housing - Saga RP</title>
+    <meta name="theme-color" content="#03080b">
+    <meta name="description" content="Saga RP está realizando tareas de mantenimiento. Volveremos pronto.">
+    <title>Mantenimiento - Saga RP</title>
 
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="icon" href="../assets/logo.png" type="image/png">
@@ -39,9 +41,7 @@
             overflow-x: hidden;
         }
 
-        main {
-            flex: 1;
-        }
+        main { flex: 1; }
 
         .navbar {
             background: rgba(3, 8, 11, 0.86);
@@ -49,13 +49,11 @@
             border-bottom: 1px solid rgba(124,255,43,.18);
         }
 
-        .nav-logo img,
-        .footer-logo img {
+        .nav-logo img, .footer-logo img {
             filter: drop-shadow(0 0 14px rgba(124,255,43,.45));
         }
 
-        .nav-link:hover,
-        .nav-link.active {
+        .nav-link:hover, .nav-link.active {
             color: var(--accent-color);
             text-shadow: 0 0 16px var(--accent-glow);
         }
@@ -129,8 +127,7 @@
             content: "";
             position: absolute;
             inset: 0;
-            background:
-                radial-gradient(circle at center, rgba(124,255,43,.22), transparent 45%);
+            background: radial-gradient(circle at center, rgba(124,255,43,.22), transparent 45%);
             pointer-events: none;
         }
 
@@ -140,9 +137,7 @@
             font-size: clamp(2.6rem, 5vw, 4.4rem);
             font-weight: 800;
             color: #ffffff;
-            text-shadow:
-                0 0 14px rgba(124,255,43,.55),
-                0 0 38px rgba(124,255,43,.35);
+            text-shadow: 0 0 14px rgba(124,255,43,.55), 0 0 38px rgba(124,255,43,.35);
             margin-bottom: .7rem;
         }
 
@@ -153,288 +148,217 @@
             font-size: 1.05rem;
         }
 
-        .content-card {
-            background:
-                linear-gradient(145deg, rgba(10,24,22,.92), rgba(4,10,13,.96));
+        .maintenance-wrap {
+            max-width: 900px;
+            margin: 0 auto 4.5rem;
+            padding: 0 1rem;
+        }
+
+        .maintenance-card {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: clamp(2rem, 5vw, 3.5rem);
+            background: linear-gradient(145deg, rgba(10,24,22,.94), rgba(4,10,13,.97));
             backdrop-filter: blur(14px);
             border: 1px solid var(--border-soft);
             border-radius: 24px;
-            padding: 2rem;
-            margin-bottom: 2rem;
-            box-shadow:
-                0 20px 50px rgba(0,0,0,.48),
-                0 0 40px rgba(124,255,43,.08);
+            box-shadow: 0 20px 50px rgba(0,0,0,.48), 0 0 40px rgba(124,255,43,.08);
             opacity: 0;
-            transform: translateY(40px);
-            transition:
-                opacity .6s ease-out,
-                transform .6s ease-out,
-                border-color .25s ease,
-                box-shadow .25s ease;
+            transform: translateY(35px);
+            transition: opacity .7s ease, transform .7s ease, border-color .25s ease, box-shadow .25s ease;
         }
 
-        .content-card:hover {
-            border-color: rgba(124,255,43,.42);
-            box-shadow:
-                0 25px 65px rgba(0,0,0,.58),
-                0 0 45px rgba(124,255,43,.14);
-        }
-
-        .content-card.is-visible {
+        .maintenance-card.is-visible {
             opacity: 1;
             transform: translateY(0);
         }
 
-        .content-card h2 {
-            margin-top: 0;
-            color: var(--accent-color);
-            text-shadow: 0 0 18px rgba(124,255,43,.3);
-            font-size: 1.8rem;
+        .maintenance-card:hover {
+            border-color: rgba(124,255,43,.42);
+            box-shadow: 0 25px 65px rgba(0,0,0,.58), 0 0 45px rgba(124,255,43,.14);
         }
 
-        .intro-text p {
-            line-height: 1.75;
-            color: var(--text-dark);
-            margin-bottom: 1rem;
-        }
-
-        .text-important {
-            color: var(--accent-color);
-            font-weight: 700;
-            text-shadow: 0 0 12px rgba(124,255,43,.25);
-        }
-
-        .map-container {
-            height: 500px;
-            overflow: hidden;
-            border-radius: 18px;
-            cursor: grab;
-            position: relative;
-            border: 1px solid rgba(124,255,43,.22);
-            box-shadow:
-                0 14px 35px rgba(0,0,0,.5),
-                0 0 28px rgba(124,255,43,.12);
-        }
-
-        .map-container:active {
-            cursor: grabbing;
-        }
-
-        .map-container #housing-map {
-            width: 100%;
-            height: auto;
-        }
-
-        .map-controls {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            z-index: 10;
-            display: flex;
-            gap: 7px;
-        }
-
-        .map-controls button {
-            background: rgba(3,8,11,.86);
-            border: 1px solid rgba(124,255,43,.35);
-            color: var(--accent-color);
-            width: 36px;
-            height: 36px;
-            border-radius: 9px;
-            cursor: pointer;
-            font-size: 1.2rem;
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 0 14px rgba(124,255,43,.12);
-            transition: .2s ease;
-        }
-
-        .map-controls button:hover {
-            background: rgba(124,255,43,.14);
-            transform: translateY(-2px);
-            box-shadow: 0 0 18px rgba(124,255,43,.28);
-        }
-
-        .housing-layout-grid {
+        .maintenance-icon {
+            width: 112px;
+            height: 112px;
             display: grid;
-            grid-template-columns: 1fr 1.7fr;
-            gap: 2rem;
-            align-items: start;
+            place-items: center;
+            margin: 0 auto 1.8rem;
+            border-radius: 30px;
+            border: 1px solid rgba(124,255,43,.24);
+            background: linear-gradient(145deg, rgba(124,255,43,.15), rgba(0,255,170,.04));
+            box-shadow: inset 0 0 28px rgba(124,255,43,.05), 0 0 35px rgba(124,255,43,.10);
+            font-size: 3.3rem;
+            animation: tool-float 4s ease-in-out infinite;
         }
 
-        .price-table {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 0 .7rem;
-            margin-top: 1.5rem;
-            text-align: left;
+        @keyframes tool-float {
+            0%, 100% { transform: translateY(0) rotate(-4deg); }
+            50% { transform: translateY(-9px) rotate(4deg); }
         }
 
-        .price-table th {
-            padding: 1rem;
-            background: linear-gradient(135deg, #7CFF2B, #18d66f);
-            color: #061006;
-            font-weight: 800;
+        .maintenance-status {
+            display: inline-flex;
+            align-items: center;
+            gap: .6rem;
+            padding: .55rem 1rem;
+            margin-bottom: 1.2rem;
+            color: var(--accent-color);
+            background: rgba(124,255,43,.07);
+            border: 1px solid rgba(124,255,43,.25);
+            border-radius: 999px;
+            font-size: .72rem;
+            font-weight: 700;
+            letter-spacing: .12em;
             text-transform: uppercase;
-            font-size: .78rem;
-            letter-spacing: .05em;
         }
 
-        .price-table th:first-child {
-            border-radius: 12px 0 0 12px;
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent-color);
+            box-shadow: 0 0 12px var(--accent-glow);
+            animation: status-pulse 1.5s infinite;
         }
 
-        .price-table th:last-child {
-            border-radius: 0 12px 12px 0;
-            text-align: right;
+        @keyframes status-pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: .4; transform: scale(.72); }
         }
 
-        .price-table td {
-            padding: 1rem;
-            background: rgba(124,255,43,.045);
-            border-top: 1px solid rgba(124,255,43,.14);
-            border-bottom: 1px solid rgba(124,255,43,.14);
-            font-size: .95rem;
+        .maintenance-card h2 {
+            margin: 0 0 1rem;
+            color: #fff;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.15;
+            font-weight: 800;
+            text-shadow: 0 0 18px rgba(124,255,43,.25);
+        }
+
+        .maintenance-card h2 span {
+            color: var(--accent-color);
+            text-shadow: 0 0 18px rgba(124,255,43,.35);
+        }
+
+        .maintenance-description {
+            max-width: 650px;
+            margin: 0 auto;
             color: var(--text-dark);
+            line-height: 1.85;
+            font-size: .98rem;
         }
 
-        .price-table td:first-child {
-            border-left: 1px solid rgba(124,255,43,.14);
-            border-radius: 12px 0 0 12px;
-            color: #ffffff;
+        .progress-box {
+            max-width: 540px;
+            margin: 2.2rem auto 1.8rem;
+            padding: 1.1rem 1.25rem;
+            text-align: left;
+            border: 1px solid rgba(124,255,43,.14);
+            border-radius: 15px;
+            background: rgba(124,255,43,.04);
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: .8rem;
+            color: var(--text-dark);
+            font-size: .78rem;
             font-weight: 600;
         }
 
-        .price-table td:last-child {
-            border-right: 1px solid rgba(124,255,43,.14);
-            border-radius: 0 12px 12px 0;
-        }
+        .progress-info strong { color: var(--accent-color); }
 
-        .price-table .price {
-            color: var(--success);
-            font-weight: 800;
-            text-align: right;
-            text-shadow: 0 0 12px rgba(124,255,43,.3);
-        }
-
-        .zone-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem;
-            margin-top: 1.5rem;
-        }
-
-        .zone-card {
-            position: relative;
+        .progress-track {
+            height: 6px;
             overflow: hidden;
-            background: rgba(124,255,43,.045);
-            border: 1px solid rgba(124,255,43,.16);
-            border-radius: 16px;
-            padding: 1.25rem;
-            text-align: left;
-            text-decoration: none;
-            color: inherit;
-            display: block;
-            transition: transform .25s ease, box-shadow .25s ease, background .25s ease, border-color .25s ease;
+            border-radius: 20px;
+            background: rgba(255,255,255,.08);
         }
 
-        .zone-card::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: -80%;
-            width: 60%;
+        .progress-bar {
+            width: 35%;
             height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(124,255,43,.13), transparent);
-            transform: skewX(-20deg);
-            transition: .45s ease;
+            border-radius: inherit;
+            background: linear-gradient(90deg, #7CFF2B, #00ffaa);
+            box-shadow: 0 0 15px rgba(124,255,43,.55);
+            animation: progress-loading 2.2s ease-in-out infinite;
         }
 
-        .zone-card:hover::before {
-            left: 120%;
+        @keyframes progress-loading {
+            0% { transform: translateX(-110%); }
+            55% { transform: translateX(150%); }
+            100% { transform: translateX(300%); }
         }
 
-        .zone-card:hover {
-            transform: translateY(-5px);
-            background: rgba(124,255,43,.08);
-            border-color: rgba(124,255,43,.38);
-            box-shadow:
-                0 14px 30px rgba(0,0,0,.35),
-                0 0 24px rgba(124,255,43,.12);
+        .maintenance-note {
+            color: #8fa197;
+            font-size: .86rem;
+            line-height: 1.7;
         }
 
-        .zone-card h3 {
-            position: relative;
-            color: #ffffff;
-            margin: 0 0 .4rem 0;
-            font-size: 1rem;
+        .maintenance-note strong {
+            color: var(--accent-color);
+        }
+
+        .maintenance-discord {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: .6rem;
+            margin-top: 1.2rem;
+            padding: .85rem 1.35rem;
+            border-radius: 10px;
+            text-decoration: none;
             font-weight: 700;
         }
 
-        .zone-card p {
-            position: relative;
-            color: var(--text-dark);
-            font-size: .82rem;
-            margin: 0;
-            line-height: 1.55;
+        .maintenance-divider {
+            width: 58px;
+            height: 2px;
+            margin: 2rem auto 1.2rem;
+            border-radius: 10px;
+            background: linear-gradient(90deg, transparent, var(--accent-color), transparent);
         }
 
-        .footer {
-            padding-top: 3rem;
+        .maintenance-small {
+            color: rgba(183,199,189,.55);
+            font-size: .75rem;
         }
 
-        .footer-logo img {
-            max-width: 150px;
-        }
-
-        @media (max-width: 1024px) {
-            .housing-layout-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .zone-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
+        .footer { padding-top: 3rem; }
+        .footer-logo img { max-width: 150px; }
 
         @media (max-width: 600px) {
-            body {
-                padding-top: 70px;
-            }
+            body { padding-top: 70px; }
+            .page-header { padding: 4rem 1rem 3.5rem; }
+            .maintenance-wrap { margin-bottom: 3rem; }
+            .maintenance-card { padding: 1.6rem 1.2rem; border-radius: 19px; }
+            .maintenance-icon { width: 92px; height: 92px; font-size: 2.7rem; border-radius: 25px; }
+            .maintenance-description { font-size: .9rem; }
+            .progress-box { padding: 1rem; }
+        }
 
-            .page-header {
-                padding: 4rem 1rem 3.5rem;
-            }
-
-            .content-card {
-                padding: 1.4rem;
-            }
-
-            .map-container {
-                height: 380px;
-            }
-
-            .zone-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .price-table th,
-            .price-table td {
-                padding: .85rem;
-                font-size: .82rem;
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                scroll-behavior: auto !important;
             }
         }
     </style>
 </head>
 
 <body>
-    <div class="aurora-container">
+    <div class="aurora-container" aria-hidden="true">
         <div class="aurora-blob one"></div>
         <div class="aurora-blob two"></div>
     </div>
 
+    <!-- Header / navegación original de Saga RP -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="../index" class="nav-logo"><img src="../assets/logo2.png" alt="Saga RP Logo"></a>
@@ -455,82 +379,54 @@
                         <a href="../pages/comandos">Comandos</a>
                     </div>
                 </li>
-                <li class="nav-item"><a href="index" class="nav-link active">Housing</a></li>
+                <li class="nav-item"><a href="../pages/housing/index" class="nav-link">Housing</a></li>
             </ul>
-            <div class="nav-join"><a href="https://discord.gg/sagarp" target="_blank" class="btn btn-primary">Discord</a></div>
+            <div class="nav-join"><a href="https://discord.gg/sagarp" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Discord</a></div>
             <div class="hamburger"><span></span><span></span><span></span></div>
         </div>
     </nav>
 
     <main>
         <header class="page-header">
-            <h1 class="page-title">Housing y Propiedades</h1>
-            <p class="page-subtitle">Explora las zonas residenciales de Los Santos y encuentra tu hogar ideal.</p>
+            <h1 class="page-title">Mantenimiento</h1>
+            <p class="page-subtitle">Estamos trabajando para mejorar tu experiencia en Saga RP.</p>
         </header>
 
-        <div class="container">
-            <div class="content-card intro-text">
-                <p>En esta web podrás seleccionar qué inmueble quieres y sus interiores, ten en cuenta que cada zona tiene un precio preestablecido, estos precios los puedes ver a continuación y las zonas están indicadas en la sección Casas.</p>
-                <p>¡Recuerda escoger bien tanto el exterior como el interior de tu casa no vaya ser que luego te arrepientas!</p>
-                <p><strong class="text-important">IMPORTANTE - Rockford Hills</strong> y <strong class="text-important">Vinewood Hills</strong> están bajo aprobación del staff según la IDP del personaje.</p>
-            </div>
+        <section class="maintenance-wrap">
+            <div class="maintenance-card">
+                <div class="maintenance-status"><span class="status-dot"></span> Mantenimiento en curso</div>
+                <div class="maintenance-icon" aria-hidden="true">⚙️</div>
 
-            <div class="content-card">
-                <h2 style="text-align: center;">Mapa Interactivo de Zonas</h2>
-                <div class="map-container">
-                    <img src="../assets-housing/mapa.png" alt="Mapa de Zonas de Housing" id="housing-map">
-                    <div class="map-controls">
-                        <button id="zoom-in">+</button>
-                        <button id="zoom-out">-</button>
-                        <button id="reset-zoom">⟲</button>
+                <h2>Volvemos <span>muy pronto.</span></h2>
+                <p class="maintenance-description">
+                    Estamos realizando algunos ajustes y mejoras en nuestra plataforma para ofrecerte
+                    una experiencia aún mejor. Mientras trabajamos, la página permanecerá temporalmente
+                    fuera de servicio. Gracias por tu paciencia y por seguir formando parte de Saga RP.
+                </p>
+
+                <div class="progress-box">
+                    <div class="progress-info">
+                        <span id="progress-message">Actualizando sistemas</span>
+                        <strong id="status-text">En proceso</strong>
                     </div>
-                </div>
-            </div>
-
-            <div class="housing-layout-grid">
-                <div class="content-card">
-                    <h2>Tabla de Precios por Zona</h2>
-                    <table class="price-table">
-                        <thead>
-                            <tr>
-                                <th>Zona</th>
-                                <th>Rango de Precios</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Barrios Bajos</td><td class="price">60.000$ a 80.000$</td></tr>
-                            <tr><td>Sandy Shores</td><td class="price">62.500$ a 100.000$</td></tr>
-                            <tr><td>Grapeseed</td><td class="price">75.000$</td></tr>
-                            <tr><td>Downtown</td><td class="price">100.000$</td></tr>
-                            <tr><td>Paleto Bay</td><td class="price">100.000$</td></tr>
-                            <tr><td>Vespucci Beach</td><td class="price">125.000$ a 300.000$</td></tr>
-                            <tr><td>Mirror Park</td><td class="price">162.500$</td></tr>
-                            <tr><td>Great Ocean</td><td class="price">250.000$ a 325.000$</td></tr>
-                            <tr><td>Vinewood Hills</td><td class="price">437.500$ a 625.000$</td></tr>
-                            <tr><td>Rockford Hills</td><td class="price">875.000$ a 1.250.000$</td></tr>
-                        </tbody>
-                    </table>
+                    <div class="progress-track"><div class="progress-bar"></div></div>
                 </div>
 
-                <div class="content-card">
-                    <h2>Zonas Disponibles</h2>
-                    <div class="zone-grid">
-                        <a href="barrios-bajos" class="zone-card"><h3>Barrios Bajos</h3><p>Propiedades económicas y acceso a la cultura local.</p></a>
-                        <a href="downtown" class="zone-card"><h3>Downtown</h3><p>El corazón de la ciudad, vida urbana vibrante.</p></a>
-                        <a href="mirror-park" class="zone-card"><h3>Mirror Park</h3><p>Ambiente moderno y tranquilo, ideal para la familia.</p></a>
-                        <a href="vespucci-beach" class="zone-card"><h3>Vespucci Beach</h3><p>Vistas al mar y estilo de vida costero.</p></a>
-                        <a href="rockford-hills" class="zone-card"><h3>Rockford Hills</h3><p>Lujo y exclusividad en la zona más prestigiosa.</p></a>
-                        <a href="vinewood-hills" class="zone-card"><h3>Vinewood Hills</h3><p>Vistas panorámicas y residencias de alto nivel.</p></a>
-                        <a href="great-ocean" class="zone-card"><h3>Great Ocean</h3><p>Playas extensas y un ambiente relajado junto al mar.</p></a>
-                        <a href="sandy-shores" class="zone-card"><h3>Sandy Shores</h3><p>El encanto del desierto y la tranquilidad rural.</p></a>
-                        <a href="grapeseed" class="zone-card"><h3>Grapeseed</h3><p>Amplios terrenos y vida agrícola en el campo.</p></a>
-                        <a href="paleto-bay" class="zone-card"><h3>Paleto Bay</h3><p>Pequeño pueblo costero con aire fresco y naturaleza.</p></a>
-                    </div>
-                </div>
+                <p class="maintenance-note">
+                    ¿Quieres mantenerte informado? <strong>Únete a nuestra comunidad</strong> para recibir novedades.
+                </p>
+                <a href="https://discord.gg/sagarp" target="_blank" rel="noopener noreferrer" class="btn btn-primary maintenance-discord">
+                    <img src="../assets/discord-logo.png" alt="" style="width:20px;height:20px;">
+                    Visitar Discord
+                </a>
+
+                <div class="maintenance-divider"></div>
+                <p class="maintenance-small">Gracias por tu comprensión. Nos vemos dentro de poco.</p>
             </div>
-        </div>
+        </section>
     </main>
 
+    <!-- Footer original de Saga RP -->
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-top">
@@ -545,58 +441,59 @@
                         <li><a href="../pages/acceso">Acceso al Servidor</a></li>
                         <li><a href="/pages/normativas/normativas">Normativas</a></li>
                         <li><a href="../pages/controles">Controles</a></li>
-                        <li><a href="index">Housing</a></li>
+                        <li><a href="../pages/housing/index">Housing</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
                     <h4>Comunidad</h4>
                     <div class="social-links">
-                        <a href="https://discord.gg/sagarp" target="_blank" title="Discord"><img src="../assets/discord-logo.png" alt="Discord Logo" style="width: 28px; height: 28px;"></a>
-                        <a href="https://x.com/RolePlay_Saga" target="_blank" title="Twitter/X">𝕏</a>
+                        <a href="https://discord.gg/sagarp" target="_blank" rel="noopener noreferrer" title="Discord"><img src="../assets/discord-logo.png" alt="Discord Logo" style="width:28px;height:28px;"></a>
+                        <a href="https://x.com/RolePlay_Saga" target="_blank" rel="noopener noreferrer" title="Twitter/X">𝕏</a>
                     </div>
                 </div>
             </div>
             <hr class="footer-divider">
-            <div class="footer-bottom"><p>&copy; 2025 Saga RP. Todos los derechos reservados.</p></div>
+            <div class="footer-bottom"><p>&copy; <span id="current-year">2026</span> Saga RP. Todos los derechos reservados.</p></div>
         </div>
     </footer>
 
-    <script src="https://unpkg.com/@panzoom/panzoom@4.5.1/dist/panzoom.min.js"></script>
-
     <script>
-        const scrollObserver = new IntersectionObserver((entries) => {
-            entries.forEach((entry, index) => {
-                if (entry.isIntersecting) {
-                    const delay = index * 100;
-                    entry.target.style.transitionDelay = `${delay}ms`;
-                    entry.target.classList.add('is-visible');
-                    scrollObserver.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
+        // Animación de entrada de la tarjeta al aparecer en pantalla.
+        const maintenanceCard = document.querySelector('.maintenance-card');
 
-        document.querySelectorAll('.content-card').forEach((element) => {
-            scrollObserver.observe(element);
-        });
+        if ('IntersectionObserver' in window) {
+            const cardObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        cardObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
 
-        document.addEventListener('DOMContentLoaded', () => {
-            const mapElement = document.getElementById('housing-map');
-            const zoomInButton = document.getElementById('zoom-in');
-            const zoomOutButton = document.getElementById('zoom-out');
-            const resetButton = document.getElementById('reset-zoom');
+            cardObserver.observe(maintenanceCard);
+        } else {
+            maintenanceCard.classList.add('is-visible');
+        }
 
-            const panzoom = Panzoom(mapElement, {
-                maxScale: 5,
-                minScale: 0.8,
-                contain: 'outside'
-            });
+        // Año automático en el footer.
+        document.getElementById('current-year').textContent = new Date().getFullYear();
 
-            zoomInButton.addEventListener('click', () => panzoom.zoomIn());
-            zoomOutButton.addEventListener('click', () => panzoom.zoomOut());
-            resetButton.addEventListener('click', () => panzoom.reset());
+        // Rotación del texto de estado para indicar que el mantenimiento sigue activo.
+        const statusText = document.getElementById('status-text');
+        const progressMessage = document.getElementById('progress-message');
+        const maintenanceMessages = [
+            ['En proceso', 'Actualizando sistemas'],
+            ['Aplicando mejoras', 'Optimizando la plataforma'],
+            ['Casi listos', 'Realizando comprobaciones']
+        ];
+        let messageIndex = 0;
 
-            mapElement.parentElement.addEventListener('wheel', panzoom.zoomWithWheel);
-        });
+        window.setInterval(() => {
+            messageIndex = (messageIndex + 1) % maintenanceMessages.length;
+            statusText.textContent = maintenanceMessages[messageIndex][0];
+            progressMessage.textContent = maintenanceMessages[messageIndex][1];
+        }, 3500);
     </script>
 
     <script src="../js/script.js"></script>
