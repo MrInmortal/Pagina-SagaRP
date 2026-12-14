@@ -3,18 +3,18 @@
    ========================================================= */
 
 :root {
-    --accent-color: #7CFF2B;
-    --accent-glow: rgba(124, 255, 43, 0.55);
+    --accent-color: #F2CB70;
+    --accent-glow: rgba(242, 203, 112, 0.55);
 
     --bg-dark: #03080b;
-    --bg-card: rgba(7, 18, 18, 0.86);
+    --bg-card: rgba(9, 15, 23, 0.86);
 
     --text-light: #ffffff;
-    --text-muted: #b7c7bd;
+    --text-muted: #C8C2B5;
 
-    --border-soft: rgba(124, 255, 43, 0.18);
+    --border-soft: rgba(242, 203, 112, 0.18);
 
-    --success: #7CFF2B;
+    --success: #F2CB70;
 }
 
 /* =========================================================
@@ -26,11 +26,11 @@ body {
 
     background:
         radial-gradient(circle at top left,
-            rgba(124,255,43,.12),
+            rgba(242,203,112,.12),
             transparent 34%),
 
         radial-gradient(circle at bottom right,
-            rgba(0,255,170,.08),
+            rgba(242,203,112,.08),
             transparent 34%),
 
         #03080b !important;
@@ -50,13 +50,13 @@ body {
     backdrop-filter: blur(16px);
 
     border-bottom:
-        1px solid rgba(124,255,43,.18) !important;
+        1px solid rgba(242,203,112,.18) !important;
 }
 
 .nav-logo img,
 .footer-logo img {
     filter:
-        drop-shadow(0 0 14px rgba(124,255,43,.45));
+        drop-shadow(0 0 14px rgba(242,203,112,.45));
 }
 
 .nav-link:hover,
@@ -114,7 +114,7 @@ body {
 
         radial-gradient(
             circle at center,
-            rgba(124,255,43,.18),
+            rgba(242,203,112,.18),
             transparent 45%
         );
 
@@ -141,8 +141,8 @@ body {
     margin-bottom: .6rem !important;
 
     text-shadow:
-        0 0 12px rgba(124,255,43,.5),
-        0 0 34px rgba(124,255,43,.35) !important;
+        0 0 12px rgba(242,203,112,.5),
+        0 0 34px rgba(242,203,112,.35) !important;
 }
 
 .page-subtitle {
@@ -175,7 +175,7 @@ body {
     background:
         linear-gradient(
             145deg,
-            rgba(10,24,22,.92),
+            rgba(14, 19, 28,.92),
             rgba(4,10,13,.96)
         ) !important;
 
@@ -188,7 +188,7 @@ body {
 
     box-shadow:
         0 20px 50px rgba(0,0,0,.48),
-        0 0 40px rgba(124,255,43,.08) !important;
+        0 0 40px rgba(242,203,112,.08) !important;
 
     backdrop-filter: blur(14px);
 
@@ -202,11 +202,11 @@ body {
     transform: translateY(-4px);
 
     border-color:
-        rgba(124,255,43,.45) !important;
+        rgba(242,203,112,.45) !important;
 
     box-shadow:
         0 25px 65px rgba(0,0,0,.58),
-        0 0 45px rgba(124,255,43,.14) !important;
+        0 0 45px rgba(242,203,112,.14) !important;
 }
 
 /* =========================================================
@@ -241,11 +241,11 @@ body {
     overflow: hidden;
 
     border:
-        1px solid rgba(124,255,43,.22) !important;
+        1px solid rgba(242,203,112,.22) !important;
 
     box-shadow:
         0 14px 35px rgba(0,0,0,.5),
-        0 0 28px rgba(124,255,43,.12) !important;
+        0 0 28px rgba(242,203,112,.12) !important;
 }
 
 .main-image img {
@@ -314,7 +314,7 @@ body {
     transform: translateY(-3px);
 
     box-shadow:
-        0 0 22px rgba(124,255,43,.35) !important;
+        0 0 22px rgba(242,203,112,.35) !important;
 }
 
 /* =========================================================
@@ -333,7 +333,7 @@ body {
     margin-bottom: 1rem;
 
     text-shadow:
-        0 0 18px rgba(124,255,43,.35);
+        0 0 18px rgba(242,203,112,.35);
 }
 
 .interior-details p {
@@ -368,12 +368,12 @@ body {
     font-weight: 700;
 
     background:
-        rgba(124,255,43,.12) !important;
+        rgba(242,203,112,.12) !important;
 
     border:
-        1px solid rgba(124,255,43,.35) !important;
+        1px solid rgba(242,203,112,.35) !important;
 
-    color: #dfffcb !important;
+    color: #FFE8B0 !important;
 }
 
 /* =========================================================
@@ -404,10 +404,10 @@ body {
     padding: 1.15rem 1.2rem !important;
 
     background:
-        rgba(124,255,43,.045) !important;
+        rgba(242,203,112,.045) !important;
 
     border:
-        1px solid rgba(124,255,43,.14) !important;
+        1px solid rgba(242,203,112,.14) !important;
 
     border-radius: 12px !important;
 
@@ -420,10 +420,10 @@ body {
     transform: translateX(4px);
 
     background:
-        rgba(124,255,43,.08) !important;
+        rgba(242,203,112,.08) !important;
 
     border-color:
-        rgba(124,255,43,.35) !important;
+        rgba(242,203,112,.35) !important;
 }
 
 .info-list strong {
@@ -433,7 +433,7 @@ body {
 }
 
 .info-list span {
-    color: #c7d4ca;
+    color: #D6CCB8;
 
     text-align: right;
 }
@@ -445,7 +445,7 @@ body {
     font-weight: 800;
 
     text-shadow:
-        0 0 12px rgba(124,255,43,.35);
+        0 0 12px rgba(242,203,112,.35);
 }
 
 /* =========================================================
@@ -470,8 +470,8 @@ body {
     background:
         linear-gradient(
             135deg,
-            #7CFF2B,
-            #18d66f
+            #F2CB70,
+            #C99532
         ) !important;
 
     color: #061006 !important;
@@ -479,7 +479,7 @@ body {
     border: none !important;
 
     box-shadow:
-        0 0 24px rgba(124,255,43,.28) !important;
+        0 0 24px rgba(242,203,112,.28) !important;
 
     transition:
         transform .25s ease,
@@ -490,7 +490,7 @@ body {
     transform: translateY(-2px);
 
     box-shadow:
-        0 0 36px rgba(124,255,43,.5) !important;
+        0 0 36px rgba(242,203,112,.5) !important;
 }
 
 .btn-secondary {
@@ -509,12 +509,12 @@ body {
     font-weight: 700;
 
     border:
-        1px solid rgba(124,255,43,.25) !important;
+        1px solid rgba(242,203,112,.25) !important;
 
     background:
-        rgba(124,255,43,.06) !important;
+        rgba(242,203,112,.06) !important;
 
-    color: #dfffcb !important;
+    color: #FFE8B0 !important;
 
     transition: .25s ease;
 }
@@ -539,12 +539,12 @@ body {
     background:
         linear-gradient(
             to bottom,
-            #071212,
+            #0B111A,
             #03080b
         ) !important;
 
     border-top:
-        1px solid rgba(124,255,43,.14) !important;
+        1px solid rgba(242,203,112,.14) !important;
 }
 
 .footer-logo img {
@@ -555,8 +555,8 @@ body {
     background:
         linear-gradient(
             90deg,
-            #7CFF2B,
-            #18d66f
+            #F2CB70,
+            #C99532
         ) !important;
 }
 
