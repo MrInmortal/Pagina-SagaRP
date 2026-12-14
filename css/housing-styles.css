@@ -1,3 +1,4 @@
+
 .gallery-grid {
     display: grid;
 
@@ -38,7 +39,7 @@
     object-fit: cover;
 
     border-bottom:
-        1px solid rgba(124,255,43,.12);
+        1px solid rgba(242,203,112,.22);
 
     transition:
         transform .35s ease,
@@ -61,7 +62,7 @@
     font-size: 1.2rem;
 
     text-shadow:
-        0 0 12px rgba(124,255,43,.18);
+        0 0 12px rgba(242,203,112,.35);
 }
 
 .gallery-item p {
