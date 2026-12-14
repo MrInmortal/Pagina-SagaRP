@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -9,11 +10,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    
+
     <style>
         :root {
             --primary-color: #03080b;
-            --accent-color: #7CFF2B;
+            --accent-color: #F2CB70;
             --text-light: #ffffff;
         }
 
@@ -45,14 +46,14 @@
         .aurora-blob.one {
             width: 500px;
             height: 500px;
-            background: #7CFF2B;
+            background: #F2CB70;
             animation: move-blob-1 25s infinite alternate ease-in-out;
         }
 
         .aurora-blob.two {
             width: 400px;
             height: 400px;
-            background: #00ffaa;
+            background: #C99532;
             animation: move-blob-2 30s infinite alternate ease-in-out;
         }
 
@@ -68,8 +69,8 @@
 
         .page-header .page-title {
             text-shadow:
-                0 0 14px rgba(124,255,43,.6),
-                0 0 38px rgba(124,255,43,.35);
+                0 0 14px rgba(242,203,112,.6),
+                0 0 38px rgba(242,203,112,.35);
         }
 
         .essential-controls {
@@ -81,9 +82,9 @@
 
         .essential-card {
             background:
-                linear-gradient(145deg, rgba(10,24,22,.92), rgba(4,10,13,.96));
+                linear-gradient(145deg, rgba(24,19,10,.92), rgba(4,10,13,.96));
             backdrop-filter: blur(10px);
-            border: 1px solid rgba(124,255,43,.18);
+            border: 1px solid rgba(242,203,112,.18);
             border-radius: 12px;
             padding: 1.5rem;
             text-align: center;
@@ -92,7 +93,7 @@
             transform: translateY(30px);
             box-shadow:
                 0 18px 42px rgba(0,0,0,.42),
-                0 0 28px rgba(124,255,43,.08);
+                0 0 28px rgba(242,203,112,.08);
         }
 
         .essential-card.is-visible {
@@ -102,17 +103,17 @@
 
         .essential-card:hover {
             transform: translateY(-8px) !important;
-            border-color: rgba(124,255,43,.42);
+            border-color: rgba(242,203,112,.42);
             box-shadow:
                 0 24px 56px rgba(0,0,0,.55),
-                0 0 34px rgba(124,255,43,.16);
+                0 0 34px rgba(242,203,112,.16);
         }
 
         .essential-icon {
             font-size: 2.5rem;
             color: var(--accent-color);
             line-height: 1;
-            text-shadow: 0 0 16px rgba(124,255,43,.35);
+            text-shadow: 0 0 16px rgba(242,203,112,.35);
         }
 
         .essential-title {
@@ -124,16 +125,16 @@
 
         .essential-key {
             display: inline-block;
-            background: linear-gradient(145deg, #071212, #03080b);
-            border: 1px solid rgba(124,255,43,.28);
+            background: linear-gradient(145deg, #171209, #03080b);
+            border: 1px solid rgba(242,203,112,.28);
             padding: 0.5rem 1.2rem;
             border-radius: 6px;
             font-family: 'Consolas', monospace;
             font-size: 1.1rem;
-            color: #dfffcb;
+            color: #F7E7C0;
             box-shadow:
                 inset 0 -2px 0 rgba(0,0,0,.35),
-                0 0 14px rgba(124,255,43,.08);
+                0 0 14px rgba(242,203,112,.08);
         }
 
         .controls-grid {
@@ -144,17 +145,17 @@
 
         .category-card {
             background:
-                linear-gradient(145deg, rgba(10,24,22,.92), rgba(4,10,13,.96));
+                linear-gradient(145deg, rgba(24,19,10,.92), rgba(4,10,13,.96));
             backdrop-filter: blur(10px);
             border-radius: 12px;
             padding: 2rem;
-            border: 1px solid rgba(124,255,43,.18);
+            border: 1px solid rgba(242,203,112,.18);
             opacity: 0;
             transform: translateY(40px);
             transition: opacity 0.6s ease-out, transform 0.6s ease-out, box-shadow .3s ease;
             box-shadow:
                 0 18px 42px rgba(0,0,0,.42),
-                0 0 28px rgba(124,255,43,.08);
+                0 0 28px rgba(242,203,112,.08);
         }
 
         .category-card.is-visible {
@@ -164,10 +165,10 @@
 
         .category-card:hover {
             transform: translateY(-8px) !important;
-            border-color: rgba(124,255,43,.42);
+            border-color: rgba(242,203,112,.42);
             box-shadow:
                 0 24px 56px rgba(0,0,0,.55),
-                0 0 34px rgba(124,255,43,.16);
+                0 0 34px rgba(242,203,112,.16);
         }
 
         .category-card h2 {
@@ -177,7 +178,7 @@
             font-size: 1.5rem;
             color: var(--accent-color);
             margin-bottom: 1.5rem;
-            text-shadow: 0 0 16px rgba(124,255,43,.35);
+            text-shadow: 0 0 16px rgba(242,203,112,.35);
         }
 
         .controls-list {
@@ -191,21 +192,21 @@
             align-items: center;
             padding: 1rem 0;
             margin-bottom: 0.5rem;
-            border-bottom: 1px solid rgba(124,255,43,.14);
+            border-bottom: 1px solid rgba(242,203,112,.14);
         }
 
         .key-badge {
-            background: linear-gradient(145deg, #071212, #03080b);
+            background: linear-gradient(145deg, #171209, #03080b);
             padding: 0.4rem 0.8rem;
             border-radius: 6px;
             font-weight: 600;
-            color: #dfffcb;
-            border: 1px solid rgba(124,255,43,.28);
+            color: #F7E7C0;
+            border: 1px solid rgba(242,203,112,.28);
             font-family: 'Consolas', monospace;
             font-size: 0.9rem;
             box-shadow:
                 inset 0 -2px 0 rgba(0,0,0,.35),
-                0 0 14px rgba(124,255,43,.08);
+                0 0 14px rgba(242,203,112,.08);
             transition: transform 0.1s, box-shadow 0.1s;
         }
 
@@ -302,7 +303,7 @@
                         <li><span>Inventario secundario</span><span class="key-badge">K</span></li>
                     </ul>
                 </div>
-                
+
                 <div class="category-card">
                     <h2>⚙️ Otros Controles</h2>
                     <ul class="controls-list">
@@ -346,7 +347,7 @@
             </div>
         </div>
     </footer>
-    
+
     <script>
         const scrollObserver = new IntersectionObserver((entries) => {
             entries.forEach((entry, index) => {
