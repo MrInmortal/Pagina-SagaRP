@@ -4,7 +4,7 @@
 :root {
     --primary-color: #03080b;
     --secondary-color: #071212;
-    --accent-color: #7CFF2B;
+    --accent-color: #F2CB70;
     --text-light: #ffffff;
     --text-dark: #b7c7bd;
 }
@@ -33,7 +33,7 @@ body {
     background: rgba(3, 8, 11, 0.86);
     backdrop-filter: blur(12px);
     z-index: 1000;
-    border-bottom: 1px solid rgba(124, 255, 43, 0.18);
+    border-bottom: 1px solid rgba(242, 203, 112, 0.18);
 }
 
 .nav-container {
@@ -48,7 +48,7 @@ body {
 .nav-logo img {
     height: 45px;
     width: auto;
-    filter: drop-shadow(0 0 14px rgba(124,255,43,.45));
+    filter: drop-shadow(0 0 14px rgba(242, 203, 112,.45));
     transition: transform 0.3s ease;
 }
 
@@ -80,7 +80,7 @@ body {
 .nav-link.active {
     color: var(--accent-color);
     border-bottom-color: var(--accent-color);
-    text-shadow: 0 0 14px rgba(124,255,43,.6);
+    text-shadow: 0 0 14px rgba(242, 203, 112,.6);
 }
 
 .dropdown-content {
@@ -96,7 +96,7 @@ body {
     transform: translateX(-50%);
     border-radius: 8px;
     margin-top: 10px;
-    border: 1px solid rgba(124,255,43,.18);
+    border: 1px solid rgba(242, 203, 112,.18);
 }
 
 .dropdown-content a {
@@ -110,7 +110,7 @@ body {
 
 .dropdown-content a:hover {
     color: var(--accent-color);
-    background-color: rgba(124,255,43,.08);
+    background-color: rgba(242, 203, 112,.08);
 }
 
 .dropdown:hover .dropdown-content {
@@ -136,25 +136,25 @@ body {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, #7CFF2B, #18d66f);
+    background: linear-gradient(135deg, #F2CB70, #C99532);
     color: #061006 !important;
-    box-shadow: 0 4px 20px rgba(124,255,43,.32);
+    box-shadow: 0 4px 20px rgba(242, 203, 112,.32);
 }
 
 .btn-primary:hover {
-    background: linear-gradient(135deg, #89ff46, #25ff84);
+    background: linear-gradient(135deg, #F7D98F, #E3B85C);
     transform: translateY(-2px);
-    box-shadow: 0 6px 28px rgba(124,255,43,.5);
+    box-shadow: 0 6px 28px rgba(242, 203, 112,.5);
 }
 
 .btn-secondary {
     background-color: transparent;
     color: var(--text-light);
-    border-color: rgba(124,255,43,.35);
+    border-color: rgba(242, 203, 112,.35);
 }
 
 .btn-secondary:hover {
-    background-color: rgba(124,255,43,.1);
+    background-color: rgba(242, 203, 112,.1);
     color: var(--accent-color);
     border-color: var(--accent-color);
 }
@@ -179,7 +179,7 @@ body {
     background: url('../images/banner.png') no-repeat center center/cover;
     position: relative;
     text-align: center;
-    border-bottom: 1px solid rgba(124,255,43,.2);
+    border-bottom: 1px solid rgba(242, 203, 112,.2);
 }
 
 .hero::before,
@@ -192,7 +192,7 @@ body {
     height: 100%;
 
     background:
-        radial-gradient(circle at center, rgba(124,255,43,.14), transparent 45%),
+        radial-gradient(circle at center, rgba(242, 203, 112,.14), transparent 45%),
         rgba(3, 8, 11, 0.76);
 
     backdrop-filter: blur(2px);
@@ -205,12 +205,12 @@ body {
     backdrop-filter: blur(10px);
     padding: 3rem 4rem;
     border-radius: 15px;
-    border: 1px solid rgba(124,255,43,.18);
+    border: 1px solid rgba(242, 203, 112,.18);
     max-width: 800px;
     animation: fadeInUp 1s ease-out;
     box-shadow:
         0 20px 50px rgba(0,0,0,.45),
-        0 0 45px rgba(124,255,43,.08);
+        0 0 45px rgba(242, 203, 112,.08);
 }
 
 .page-header .page-title,
@@ -225,8 +225,8 @@ body {
     letter-spacing: 2px;
     font-weight: bold;
     text-shadow:
-        0 0 14px rgba(124,255,43,.6),
-        0 0 42px rgba(124,255,43,.35);
+        0 0 14px rgba(242, 203, 112,.6),
+        0 0 42px rgba(242, 203, 112,.35);
     margin-bottom: 1rem;
 }
 
@@ -264,8 +264,8 @@ body {
     text-align: center;
     letter-spacing: 2px;
     text-shadow:
-        0 0 14px rgba(124,255,43,.55),
-        0 0 38px rgba(124,255,43,.35);
+        0 0 14px rgba(242, 203, 112,.55),
+        0 0 38px rgba(242, 203, 112,.35);
 }
 
 .page-subtitle {
@@ -290,20 +290,20 @@ body {
     color: var(--text-light);
     box-shadow:
         0 20px 45px rgba(0,0,0,.35),
-        0 0 35px rgba(124,255,43,.06);
+        0 0 35px rgba(242, 203, 112,.06);
 }
 
 .content-section h2 {
     color: var(--accent-color);
     margin-bottom: 1.5rem;
     font-size: 1.8rem;
-    text-shadow: 0 0 14px rgba(124,255,43,.25);
+    text-shadow: 0 0 14px rgba(242, 203, 112,.25);
 }
 
 .content-section h3 {
     color: var(--text-light);
     font-size: 1.2rem;
-    border-bottom: 1px solid rgba(124,255,43,.3);
+    border-bottom: 1px solid rgba(242, 203, 112,.3);
     padding-bottom: 0.5rem;
     margin-top: 1.5rem;
     margin-bottom: 1rem;
@@ -332,7 +332,7 @@ body {
     font-weight: bold;
     position: absolute;
     left: 0;
-    text-shadow: 0 0 8px rgba(124,255,43,.6);
+    text-shadow: 0 0 8px rgba(242, 203, 112,.6);
 }
 
 /* =================================
@@ -343,7 +343,7 @@ body {
     color: rgba(255, 255, 255, 0.7);
     text-align: center;
     padding: 2rem;
-    border-top: 1px solid rgba(124,255,43,.14);
+    border-top: 1px solid rgba(242, 203, 112,.14);
 }
 
 .footer-content {
@@ -426,7 +426,7 @@ body {
     .nav-link:hover,
     .nav-link.active {
         border-bottom: none;
-        background-color: rgba(124,255,43,.08);
+        background-color: rgba(242, 203, 112,.08);
     }
 
     .dropdown.active .dropdown-content {
@@ -486,7 +486,7 @@ body {
             #03080b);
     color: rgba(255, 255, 255, 0.7);
     padding: 4rem 2rem 2rem;
-    border-top: 1px solid rgba(124,255,43,.14);
+    border-top: 1px solid rgba(242, 203, 112,.14);
 }
 
 .footer-container {
@@ -518,14 +518,14 @@ body {
     height: 2px;
     background:
         linear-gradient(90deg,
-            #7CFF2B,
-            #18d66f);
+            #F2CB70,
+            #C99532);
 }
 
 .footer-about .footer-logo img {
     height: 50px;
     margin-bottom: 1rem;
-    filter: drop-shadow(0 0 12px rgba(124,255,43,.45));
+    filter: drop-shadow(0 0 12px rgba(242, 203, 112,.45));
 }
 
 .footer-about p {
@@ -571,7 +571,7 @@ body {
 .footer-divider {
     border: none;
     height: 1px;
-    background-color: rgba(124,255,43,.14);
+    background-color: rgba(242, 203, 112,.14);
     margin: 3rem 0;
 }
 
